@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="Bharath Surya V - Information Technology Student Portfolio">
+<title>Bharath Surya V | Portfolio</title>
+<style>
+@import url('https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap');
+:root{--ink:#172b3a;--muted:#607383;--blue:#176b87;--blue-dark:#104c65;--pale:#eaf4f6;--line:#dce7eb}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;color:var(--ink);background:#fbfdfe;font-family:'DM Sans',sans-serif;line-height:1.65}a{color:inherit;text-decoration:none}.container{width:min(1100px,calc(100% - 44px));margin:auto}
+header{position:sticky;top:0;z-index:5;background:rgba(251,253,254,.94);backdrop-filter:blur(12px);border-bottom:1px solid var(--line)}
+nav{height:72px;display:flex;align-items:center;justify-content:space-between}.brand{font:800 1.45rem Manrope,sans-serif;letter-spacing:-.06em}.brand span,h1 span{color:var(--blue)}.links{display:flex;gap:30px;align-items:center;color:var(--muted);font-weight:600;font-size:.92rem}.links a:hover{color:var(--blue)}.menu{display:none;border:0;background:none;font-size:1.5rem}
+.hero{min-height:560px;display:grid;grid-template-columns:1.15fr .85fr;align-items:center;gap:45px;padding:65px 0}.eyebrow{color:var(--blue);font-size:.73rem;font-weight:700;letter-spacing:.16em;margin:0 0 12px}h1,h2,h3{font-family:Manrope,sans-serif}h1{font-size:clamp(2.8rem,6vw,4.8rem);line-height:1.08;letter-spacing:-.065em;margin:0 0 18px}.intro{max-width:530px;color:var(--muted);font-size:1.08rem}.actions{display:flex;gap:12px;flex-wrap:wrap;margin-top:28px}.btn{padding:12px 19px;border-radius:8px;font-weight:700;font-size:.9rem;display:inline-block}.primary{background:var(--blue);color:white}.secondary{border:1px solid var(--line);background:white}.art{width:min(100%,380px);aspect-ratio:1;justify-self:end;display:grid;place-items:center;position:relative;border-radius:48% 52% 56% 44%;background:linear-gradient(145deg,#e6f2f4,#f2f7f8)}.monogram{width:185px;height:185px;border-radius:50%;display:grid;place-items:center;background:var(--blue);color:white;font:800 3.2rem Manrope;box-shadow:0 20px 50px #104c6538}.ring{position:absolute;width:82%;height:82%;border:1px solid #176b8738;border-radius:50%}.ring2{width:95%;height:95%;border-style:dashed}.tag{position:absolute;background:white;padding:7px 14px;border-radius:25px;font-size:.8rem;font-weight:700;color:var(--blue-dark);box-shadow:0 8px 25px #172b3a12}.t1{top:12%;left:4%}.t2{right:0;top:48%}.t3{bottom:9%;left:16%}
+section.content{padding:62px 0 20px}.heading{margin-bottom:25px}.heading h2,.contact h2{font-size:clamp(2rem,4vw,2.7rem);letter-spacing:-.05em;line-height:1.15;margin:0}.about{max-width:850px;padding:27px 30px;border:1px solid var(--line);border-radius:12px;background:white;color:var(--muted);font-size:1.02rem}.about p{margin:0}
+.timeline{max-width:850px;border-left:2px solid var(--line);margin-left:7px;padding:3px 0 2px 28px}.item{position:relative;padding:0 0 25px}.item:last-child{padding-bottom:0}.dot{position:absolute;width:12px;height:12px;border:3px solid white;border-radius:50%;background:var(--blue);left:-35px;top:5px;box-shadow:0 0 0 2px var(--blue)}.date{color:var(--blue);font-size:.78rem;font-weight:700;margin:0 0 5px}.item h3{font-size:1.08rem;margin:0 0 3px}.item p:last-child{color:var(--muted);margin:0}
+.skills{display:grid;grid-template-columns:1fr 1fr;gap:18px}.panel{padding:25px;border:1px solid var(--line);border-radius:12px;background:white}.panel h3{margin:0 0 18px}.chips{display:flex;flex-wrap:wrap;gap:9px}.chips span{padding:8px 12px;border-radius:6px;background:var(--pale);color:var(--blue-dark);font-size:.88rem;font-weight:600}
+.contact{margin-top:85px;padding:62px 0;background:#eff6f7}.contact-inner{display:flex;justify-content:space-between;align-items:center;gap:35px}.contact-copy{color:var(--muted);margin:13px 0 0}.details{display:grid;gap:14px;min-width:min(100%,340px)}.details a{padding:12px 16px;border:1px solid #d6e5e9;border-radius:8px;background:#ffffffc9;font-weight:600;overflow-wrap:anywhere}.details small{display:block;color:var(--blue);font-size:.72rem;letter-spacing:.1em;text-transform:uppercase}
+footer{padding:20px 0;color:var(--muted);font-size:.82rem}.foot{display:flex;justify-content:space-between;gap:20px}.foot a{color:var(--blue);font-weight:700}
+@media(max-width:760px){.hero{grid-template-columns:1fr;min-height:auto;padding:65px 0;gap:38px}.art{justify-self:center;width:min(82%,330px)}.monogram{width:150px;height:150px;font-size:2.7rem}.skills{grid-template-columns:1fr}.contact-inner{align-items:flex-start;flex-direction:column}.details{width:100%}.menu{display:block;cursor:pointer}.links{display:none;position:absolute;top:72px;left:0;right:0;padding:18px 22px 22px;background:#fbfdfe;border-bottom:1px solid var(--line);flex-direction:column;align-items:stretch}.links.open{display:flex}}
+@media(max-width:420px){.container{width:calc(100% - 32px)}.actions{flex-direction:column}.btn{text-align:center}.about,.panel{padding:21px}}
+</style>
+</head>
+<body>
+<header><nav class="container"><a class="brand" href="#home">BSV<span>.</span></a><button class="menu" aria-label="Open menu" aria-expanded="false">☰</button><div class="links"><a href="#about">About</a><a href="#education">Education</a><a href="#skills">Skills</a><a href="#contact">Contact</a></div></nav></header>
+<main>
+<section class="hero container" id="home"><div><p class="eyebrow">INFORMATION TECHNOLOGY STUDENT</p><h1>Hello, I'm<br><span>Bharath Surya V</span></h1><p class="intro">An enthusiastic IT student who enjoys learning new skills, taking on challenges, and working collaboratively.</p><div class="actions"><a class="btn primary" href="#contact">Get in touch</a><a class="btn secondary" href="#education">View my background</a></div></div><div class="art" aria-hidden="true"><div class="ring"></div><div class="ring ring2"></div><div class="monogram">BSV</div><span class="tag t1">Learn</span><span class="tag t2">Build</span><span class="tag t3">Grow</span></div></section>
+<section class="content container" id="about"><div class="heading"><p class="eyebrow">GET TO KNOW ME</p><h2>About me</h2></div><div class="about"><p>A dedicated and enthusiastic Information Technology student seeking an opportunity to begin a professional career. Passionate about learning new skills, taking on challenges, and working collaboratively. Eager to contribute positively to an organization while continuously improving.</p></div></section>
+<section class="content container" id="education"><div class="heading"><p class="eyebrow">MY BACKGROUND</p><h2>Education</h2></div><div class="timeline">
+<article class="item"><span class="dot"></span><p class="date">2024 – 2027</p><h3>Bachelor of Science in Information Technology</h3><p>Dr. G.R. Damodaran College of Science</p></article>
+<article class="item"><span class="dot"></span><p class="date">Higher Secondary · 12th</p><h3>Bharathi Matriculation Higher Secondary School</h3><p>Percentage: 54%</p></article>
+<article class="item"><span class="dot"></span><p class="date">SSLC · 10th</p><h3>Bharathi Matriculation Higher Secondary School</h3><p>Percentage: 70%</p></article>
+</div></section>
+<section class="content container" id="skills"><div class="heading"><p class="eyebrow">WHAT I'M LEARNING</p><h2>Skills</h2></div><div class="skills"><div class="panel"><h3>Technical skills</h3><div class="chips"><span>Python</span><span>MS Excel</span><span>SQL</span><span>MySQL</span><span>PHP</span></div></div><div class="panel"><h3>Soft skills</h3><div class="chips"><span>Analytical Thinking</span><span>Solution Finding</span><span>Planning &amp; Organizing</span></div></div></div></section>
+<section class="contact" id="contact"><div class="container contact-inner"><div><p class="eyebrow">LET'S CONNECT</p><h2>Get in touch</h2><p class="contact-copy">I’m open to connecting and learning about new opportunities.</p></div><div class="details"><a href="mailto:bharathsuryav1508@gmail.com"><small>Email</small>bharathsuryav1508@gmail.com</a><a href="tel:+919597189126"><small>Phone</small>+91 9597189126</a></div></div></section>
+</main>
+<footer><div class="container foot"><span>© <span id="year"></span> Bharath Surya V</span><a href="#home">Back to top ↑</a></div></footer>
+<script>
+const menu=document.querySelector('.menu'),links=document.querySelector('.links');
+menu.addEventListener('click',()=>{const open=links.classList.toggle('open');menu.setAttribute('aria-expanded',String(open));});
+document.querySelectorAll('.links a').forEach(a=>a.addEventListener('click',()=>{links.classList.remove('open');menu.setAttribute('aria-expanded','false');}));
+document.getElementById('year').textContent=new Date().getFullYear();
+</script>
+</body></html>
